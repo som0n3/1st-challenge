@@ -20,7 +20,7 @@ It is a simple, responsive product card built using HTML and CSS.
 
 ## 🔗 Live Demo
 
-- Live Site URL: [Add your live URL here](#)
+- [Live Site URL](https://mayank-garg7.github.io/frontend_mentor_projects/newbie/product_preview_card/)
 
 ---
 
@@ -55,7 +55,7 @@ The layout adapts for:
 ## 📂 Project Structure
 
 ```text
-├── .gitignore
+
 ├── index.html
 ├── README.md
 ├── style-guide.md
