@@ -53,3 +53,17 @@ The layout adapts for:
 ---
 
 ## 📂 Project Structure
+
+```text
+├── .gitignore
+├── index.html
+├── README.md
+├── style-guide.md
+├── style.css
+└── images
+    ├── favicon-32x32.png
+    ├── favicon.svg
+    ├── icon-cart.svg
+    ├── image-product-desktop.jpg
+    └── image-product-mobile.jpg
+```
